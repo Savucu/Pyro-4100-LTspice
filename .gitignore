@@ -1,0 +1,15 @@
+# LTspice simulation outputs
+*.raw
+*.log
+*.net
+*.op.raw
+*.db
+*.fft
+*.fra
+*.mna
+*.out
+*.plt~
+*.asc~
+*.bak
+.DS_Store
+Thumbs.db

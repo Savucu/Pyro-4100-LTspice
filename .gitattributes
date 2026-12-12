@@ -1,0 +1,7 @@
+# Preserve LTspice encodings and the original test package
+*.asc binary
+*.plt -text
+*.zip binary
+*.txt -text
+*.html -text
+*.md text eol=lf

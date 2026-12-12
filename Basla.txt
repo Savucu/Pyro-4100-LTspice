@@ -1,0 +1,27 @@
+﻿4100 MILKSHAKE  /  PYRO SENSÖR KARTI
+
+1. ZIP dosyasını bir klasöre çıkar. Şemaları ZIP içinden çalıştırma.
+2. Pyro_4100.asc dosyasını LTspice ile aç ve Run düğmesine bas.
+   Aynı adlı .plt dosyası aynı klasörde kalırsa üç grafik otomatik açılır.
+3. Ana testte 50 ms'de soğuk algılama, 170 ms'de normale dönüş başlar.
+   5 kΩ örnek ayarda J1-3 çıkışı yaklaşık 0 V → 23,68 V → 0 V olur.
+4. RV1'i değiştirmek için 05 AYAR bölümündeki .param POT=5k satırına
+   sağ tıkla. Örneğin POT=7.5k yaz ve tekrar Run'a bas. Etkin aralık
+   0–10 kΩ'dur. SW1=1 potu, SW1=0 sabit 7,87 kΩ direnci seçer.
+   Cf=1u girişteki C8, RB=1k R6, RL=10k test yüküdür.
+5. Pyro_Darbe.asc, beyaz hatta 2, 5, 7, 10 ve 15 ms boyunca 1,5 V uygular.
+   Bu yapay deneme kompresörün gerçek etkisini veya arıza nedenini göstermez.
+6. Sonuclar.html dosyasını tarayıcıda aç. İki test ve 11 ayar arasından
+   seçim yapıp imleci grafik üzerinde gezdir. Bu seçimler şemayı değiştirmez.
+   Kablo bağlantıları, ayarlar ve model sınırları aynı sayfanın altındadır.
+
+J2-1 kırmızı 11,3 V   |   J2-2 beyaz 3 V / 1,5 V
+J2-3 yeşil 2,5 V      |   J2-4 siyah 0 V
+J1-4 giriş 24 V       |   J1-3 Cold_Signal   |   J1-5 ortak GND
+
+Gerçek RV1 ayarı ve PLC giriş özellikleri bilinmediğinden başlangıç için
+5 kΩ ve 10 kΩ test yükü seçildi. Sensör, LM358 ve regülatör basitleştirilmiş
+modellerdir. 1 kΩ R6 soğuk durumda yaklaşık 0,52 W harcar. Notlarda 1 W
+parça yer alıyor. Gerçek kartta güç ve sıcaklık sınırlarını doğrula.
+
+LTspice 26.2.1 ile sınandı. Özel .asy veya harici üretici kütüphanesi gerekmez.
